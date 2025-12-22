@@ -1,4 +1,4 @@
-# 🧬 Breast Tumor Classification Using Deep Learning
+#  Breast Tumor Classification Using Deep Learning
 
 This repository contains the practical part of my Master’s thesis:  
 **“Application of Deep Neural Networks in Detection and Classification of Breast Tumor.”**
@@ -15,18 +15,18 @@ Each approach has its own folder, code, results, and a dedicated README.
 
 ---
 
-## 📌 What’s Inside
+##  What’s Inside
 
-- ✅ Three training pipelines for breast tumor classification
-- ✅ Transfer learning with **MobileNetV2** and **Xception**
-- ✅ Training in two stages (frozen base + fine-tuning)
-- ✅ Handling class imbalance with class weights
-- ✅ Confusion matrices + accuracy/loss curves for all three approaches
-- ✅ Discussion of what worked and what didn’t
+-  Three training pipelines for breast tumor classification
+-  Transfer learning with **MobileNetV2** and **Xception**
+-  Training in two stages (frozen base + fine-tuning)
+-  Handling class imbalance with class weights
+-  Confusion matrices + accuracy/loss curves for all three approaches
+-  Discussion of what worked and what didn’t
 
 ---
 
-## 📊 Approaches at a Glance
+##  Approaches at a Glance
 
 | Approach                     | Model        | Val Accuracy (≈) | Malignant  Recall  (≈)                    | Notes        |
 |------------------------------|--------------|------------------|----------------------         |--------------|
@@ -34,11 +34,11 @@ Each approach has its own folder, code, results, and a dedicated README.
 | **Without Masks**            | Xception     | 87%              | ~93%                           | Full-image classification       |
 | **Preprocessing + No Masks** | Xception     | ~85%             | ~90%                           | Preprocessing did not improve results  |
 
-> 🔍 The most important metric in a medical setting is **recall for malignant cases** – all three approaches are tuned to keep this high.
+>  The most important metric in a medical setting is **recall for malignant cases** – all three approaches are tuned to keep this high.
 
 ---
 
-## 🧠 Problem & Dataset
+##  Problem & Dataset
 
 The task:  
 Given an X-ray image of the breast (mammogram), predict whether it belongs to:
@@ -65,7 +65,7 @@ dataset1_with_masks/
 
 Here, the non-tumor region is masked out, so the CNN focuses on the lesion area.
 
-⚠️ The original dataset is included in the GitHub repo (size/privacy).
+The original dataset is included in the GitHub repo (size/privacy).
 To reproduce, use a 3-class breast tumor X-ray dataset organized in the same folder structure, or adapt the paths in the scripts.
 
 🏗️ Project Structure
